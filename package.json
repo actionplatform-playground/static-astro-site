@@ -1,0 +1,36 @@
+{
+  "name": "static-astro-site",
+  "version": "0.0.0",
+  "description": "",
+  "private": true,
+  "license": "UNLICENSED",
+  "author": "",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "lint": "eslint --config .code_quality/eslint.config.js . && astro check",
+    "format": "prettier --config .code_quality/.prettierrc.json --check \"src/**/*.{ts,astro,css,md}\" \"tests/**/*.ts\"",
+    "format:write": "prettier --config .code_quality/.prettierrc.json --write \"src/**/*.{ts,astro,css,md}\" \"tests/**/*.ts\"",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@astrojs/check": "^0.9.12",
+    "astro": "^7.4.13",
+    "typescript": "^6.0.3"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "eslint-plugin-astro": "^1.7.0",
+    "prettier": "^3.10.1",
+    "prettier-plugin-astro": "^1.1.2",
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^4.1.12"
+  }
+}
